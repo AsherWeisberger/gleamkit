@@ -1,0 +1,13 @@
+{
+  "name": "Gleamkit",
+  "short_name": "Gleamkit",
+  "description": "Animated code shots in the tab. Code never leaves the browser.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0D0F14",
+  "theme_color": "#0D0F14",
+  "icons": [
+    { "src": "./favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "./apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
